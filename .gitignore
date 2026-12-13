@@ -1,0 +1,14 @@
+# Docker image archive
+*.tar
+
+# Temporary files
+*.tmp
+*.log
+
+# Environment secrets
+.env
+.env.*
+
+# OS files
+Thumbs.db
+.DS_Store

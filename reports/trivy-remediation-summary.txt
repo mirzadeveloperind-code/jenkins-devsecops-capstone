@@ -1,0 +1,30 @@
+TRIVY VULNERABILITY REMEDIATION SUMMARY
+Project: Jenkins DevSecOps Capstone
+Date: 13 December 2026
+
+1. Initial Security Scan
+Tool: Trivy
+Total vulnerabilities: 4
+HIGH: 3
+MEDIUM: 1
+
+2. Remediation
+Updated the Dockerfile with:
+RUN apk upgrade --no-cache
+
+Rebuilt the Docker image:
+devsecops-app:latest
+
+3. Final Security Scan
+Tool: Trivy
+Total vulnerabilities reported: 0
+
+4. Verification
+Application URL: http://localhost:8081
+HTTP Status: 200 OK
+
+5. Result
+The updated image reported zero vulnerabilities in the final Trivy scan.
+
+Note: The original full JSON report was overwritten. Initial scan
+counts are documented here; the original scan JSON is not preserved.
